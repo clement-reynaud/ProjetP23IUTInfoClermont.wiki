@@ -25,18 +25,18 @@ _En cas de problème certaines choses ont marché pour nous :_
 # Installation Linux 
 //I. Installation :
 
-1. récupérer le fichier archive "ode-0.16.2.tar.gz" (peut être une version supérieur)
+1. récupérer le fichier archive *ode-0.16.2.tar.gz* (peut être une version supérieur)
 2. sortir de l'archive les fichiers dans un dossier de votre choix
-3. ouvrir le fichier "ode-0.16.2" créer.
+3. ouvrir le fichier *ode-0.16.2* créer.
 4. ouvrir un terminale dans le fichier.
-5. écrire "./configure" dans le terminale
-    5-1. si ça ne marche pas vérifier les droit du fichier "configure".
-    5-2. modifier les droits du fichier avec un chmod ("chmode 777 configure").
-    5-3. refaire "./configure" dans le terminale
+5. écrire *./configure* dans le terminale
+    5-1. si ça ne marche pas vérifier les droit du fichier *configure*.
+    5-2. modifier les droits du fichier avec un chmod (*chmode 777 configure*).
+    5-3. refaire *./configure* dans le terminale
 
 //II. Test.
 
-1. Dans le terminale faire "cd ode/demo"
-2. Dans le terminale faire ./demo_*nom*
+1. Dans le terminale faire *cd ode/demo*
+2. Dans le terminale faire *./demo_**nom***
 
 
