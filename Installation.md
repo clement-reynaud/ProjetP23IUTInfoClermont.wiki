@@ -30,7 +30,7 @@ En cas de problème certaines choses ont marché pour nous :
 4. ouvrir un terminale dans le fichier.
 5. écrire *./configure* dans le terminale
     5-1. si ça ne marche pas vérifier les droit du fichier *configure*.
-    5-2. modifier les droits du fichier avec un chmod (*chmode 777 configure*).
+    5-2. modifier les droits du fichier avec un chmod (*chmod 777 configure*).
     5-3. refaire *./configure* dans le terminale
 
 ## II. Test :
