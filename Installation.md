@@ -12,14 +12,14 @@ _Toutes les informations peuvent être trouver de manière plus détaillé dans 
 
 5. Accepter la migration proposé par Visual Studio
 
-Pour verifier l'installation : Lancer une démo pour vérifier que tout marche corréctement
+Pour vérifier l'installation : Lancer une démo pour vérifier que tout marche correctement
 
 
-_En cas de problème certaines choses ont marcher pour nous :_
+_En cas de problème certaines choses ont marché pour nous :_
 
 * _Réinstaller Visual Studio_
 
-* _Manuellement ajouter les .dll manquant_
+* _Manuellement ajouter les .dll manquants_
 
 
 # Installation Linux 
