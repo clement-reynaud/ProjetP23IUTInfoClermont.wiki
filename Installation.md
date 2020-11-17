@@ -24,7 +24,7 @@ En cas de problème certaines choses ont marché pour nous :
 
 ## I. Installation :
 
-1. récupérer le fichier archive *ode-0.16.2.tar.gz* (peut être une version supérieur)
+1. récupérer le fichier archive *ode-0.16.2.tar.gz* [**ici**](http://ode.org/wiki/index.php?title=Manual#Install_and_Use) (peut être une version supérieur)
 2. sortir de l'archive les fichiers dans un dossier de votre choix
 3. ouvrir le fichier *ode-0.16.2* créé.
 4. ouvrir un terminale dans le fichier.
