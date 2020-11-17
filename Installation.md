@@ -4,7 +4,7 @@ _Toutes les informations peuvent être trouver de manière plus détaillé dans 
 
 ## I. Installation :
 
-1.  Installer ODE [ici](https://bitbucket.org/odedevs/ode/src/master/)
+1.  Installer ODE [ici](https://bitbucket.org/odedevs/ode/downloads/)
 2. Ouvrir une console de commande dans le fichier **"build"**
 3. Rentrer la commande **premake4.exe --with-tests --with-demos vs2008**
 4. Ouvrir le fichier **ode.sln** avec Visual Studio
