@@ -24,14 +24,14 @@ En cas de problème certaines choses ont marché pour nous :
 
 ## I. Installation :
 
-1. récupérer le fichier archive *ode-0.16.2.tar.gz* [**ici**](http://ode.org/wiki/index.php?title=Manual#Install_and_Use) (peut être une version supérieur)
-2. sortir de l'archive les fichiers dans un dossier de votre choix
-3. ouvrir le fichier *ode-0.16.2* créé.
-4. ouvrir un terminale dans le fichier.
-5. écrire *./configure* dans le terminale
-    5-1. si ça ne marche pas vérifier les droits du fichier *configure*.
-    5-2. modifier les droits du fichier avec un chmod (*chmod 777 configure*).
-    5-3. refaire *./configure* dans le terminale
+1. Récupérer le fichier archive *ode-0.16.2.tar.gz* [**ici**](http://ode.org/wiki/index.php?title=Manual#Install_and_Use) (peut être une version supérieur)
+2. Sortir de l'archive les fichiers dans un dossier de votre choix
+3. Ouvrir le fichier *ode-0.16.2* créé.
+4. Ouvrir un terminale dans le fichier.
+5. Ecrire *./configure* dans le terminale
+    * Si ça ne marche pas vérifier les droits du fichier *configure*.
+    * Modifier les droits du fichier avec un chmod (*chmod 777 configure*).
+    * Refaire *./configure* dans le terminale
 
 ## II. Test :
 
