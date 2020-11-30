@@ -14,7 +14,7 @@ Il faut ajouter -1 fois le sinus de l'angle aux coordonnées _X_ du véhicule, e
 `xyz[2] = fz+1;`
 
 ## II. Orientation du point de vue
-Une fois les coordonnées du point de vue calculés, on peut passer à son orientation. Pour cela, on calcule l'angle entre l'axe _X_ de l'espace et la direction du véhicule.  
+Une fois les coordonnées du point de vue calculées, on peut passer à son orientation. Pour cela, on calcule l'angle entre l'axe _X_ de l'espace et la direction du véhicule.  
   
 `relx = xx - yx;`  
 `rely = xy - yy;`    
@@ -22,7 +22,7 @@ Une fois les coordonnées du point de vue calculés, on peut passer à son orien
 `teta = (relx / hyp);`  
 `alphaCos = acos(teta) * 180 / M_PI;` // M_PI = π    
   
-Nous avons remarqué que lorsque _rotation[1]_ est positif, les valeurs de l'angle de point de vue doivent être inversés ( pour passer de 180° à -180° ).  
+Nous avons remarqué que lorsque _rotation[1]_ est positif, les valeurs de l'angle de point de vue doivent être inversées ( pour passer de 180° à -180° ).  
 
 `if (rota[1] < 0) {`  
     `return alphaCos; `  
