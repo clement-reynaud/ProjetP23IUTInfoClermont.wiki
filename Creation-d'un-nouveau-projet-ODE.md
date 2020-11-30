@@ -15,7 +15,7 @@
 ### 2ème Partie : Réglages du projet
 0. Faire de votre projet le projet actif
 1. Aller dans Projet -> Propriétés de [nomduprojet]
-2. Changer les différentes catégories avec les valeurs presenté ci dessous, en prenant garde a remplacer les [nomduprojet] par le nom de votre projet
+2. Changer les différentes catégories avec les valeurs presenté ci dessous, en prenant garde a remplacer les [nomduprojet] par le nom de votre projet 
 ```
 Général:  
 	Répertoire de sortie : ..\..\lib\DebugDoubleDLL\
@@ -33,8 +33,8 @@ Editeur de liens:
 	entrée:  
 		Dépendances supplémentaires : ..\..\lib\DebugDoubleDLL\ode_doubled.lib;..\..\lib\DebugDoubleDLL\drawstuffd.lib;user32.lib;winmm.lib;gdi32.lib;opengl32.lib;glu32.lib;%(AdditionalDependencies)
 ```
-2b. Dans le cas ou le code copié qui demande "texturepath.h" copier le fichier texturepath dans ode-0.16.2/ode/demo
-3. Redémarrer VS
+2b. Dans le cas ou le code copié qui demande "texturepath.h" copier le fichier texturepath dans ode-0.16.2/ode/demo  
+3. Redémarrer VS  
 4. Linstalation est terminé  
   
 ### Erreur connue:
