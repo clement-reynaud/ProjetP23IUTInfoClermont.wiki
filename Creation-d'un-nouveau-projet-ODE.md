@@ -38,7 +38,8 @@ Editeur de liens:
 4. Linstalation est terminé  
   
 ### Erreur connue:
-* LNK1104: impossible d'ouvrir le fichier 'obj\DebugDoubleDLL\[nomduprojet]\ [nomduprojet].obj
+* LNK1104: impossible d'ouvrir le fichier 'obj\DebugDoubleDLL\[nomduprojet]\ [nomduprojet].obj  
+=> Attiention à ne pas mettre d'espaces dans Général -> Répertoire de sortie et Répertoire intermédiaire
 	
 
 
