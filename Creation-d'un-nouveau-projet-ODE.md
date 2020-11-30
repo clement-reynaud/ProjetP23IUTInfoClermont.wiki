@@ -18,8 +18,8 @@
 2. Changer les différentes catégories avec les valeurs presenté ci dessous, en prenant garde a remplacer les [nomduprojet] par le nom de votre projet
 ```
 Général:  
-	Répertoire de sortie : ..\..\lib\DebugDoubleDLL\  
-	Répertoire intermédiaire : obj\DebugDoubleDLL\[nomduprojet]\  
+	Répertoire de sortie : ..\..\lib\DebugDoubleDLL\
+	Répertoire intermédiaire : obj\DebugDoubleDLL\[nomduprojet]\
 C/C++:  
 	Général:  
 		Autre répertoire include : ..\..\include;..\..\ode\src;%(AdditionalIncludeDirectories)  
