@@ -24,15 +24,15 @@ blablabla ajout et création du canon Etienne
 
 ## 3. Création du décor
 ### a. Création du terrain
-blablabla création terrain, et dessins moches clem+marie un peu
+création terrain, et dessins  clem+marie un peu
 ### b. Création des décorations
-blablabla création fleur et sapin loris
+ création fleur et sapin loris
 
 ## 4. Mise en réseau
 ### a. Côté serveur
-blablabla mise en réseau coté serveur (clem ?)
+ mise en réseau coté serveur (clem ?)
 ### b. Côté client
-blablabl mise en réseau coté client (démultiplication d'écran) (clem ?)
+ mise en réseau coté client (démultiplication d'écran) (clem ?)
 ### c. Liaison client et serveur
 
 ## 5. Conclusion
