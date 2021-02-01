@@ -18,9 +18,9 @@
 
 ## 2. Création du robot buggy
 ### a. Création du corps du buggy
-Blabla bla création du buggy blablalbah mael
+ création du buggy  mael
 ### b. L'ajout d'un canon
-blablabla ajout et création du canon Etienne
+ ajout et création du canon Etienne
 
 ## 3. Création du décor
 ### a. Création du terrain
